@@ -9,6 +9,7 @@
 * What are some of the absolute core features you could not go without on the current system?
 * What are some things about the current system you do not like?
 * How do you input data into the current system (i.e. student's ids and module choices etc).
+* (Pricing? Or too sensitive?)
 
 # Our System
 * We intend to generate our timetables largely automatically as we believe this will generate more favourable timetables, could you foresee any potential issues with this approach?
