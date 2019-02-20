@@ -14,3 +14,4 @@
 # Our System
 * We intend to generate our timetables largely automatically as we believe this will generate more favourable timetables, could you foresee any potential issues with this approach?
 * We intend to add an attendance system (explain), do you foresee any issues with this? Would it be possible in any way to link our system with the university that you know of? How would we go about this?
+* How would you like to input data? Do you have .csvs of student data available and if so would you be interested in using these?
