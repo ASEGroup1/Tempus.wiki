@@ -1,0 +1,14 @@
+# General
+* What do you think are the most pressing issues facing scheduling at a university?
+* So far we've come up with the following items that need to be considered when selecting a room and period (room size, lecturer availability, availability of students and facilities needed - i.e. computers). Can you think of anything we're overlooking for basic scheduling?
+
+# The current System
+* How much of the timetable is generated automatically and how much is done by staff?
+* How frequently do you interact with the system? (once a day/week/month)
+* We've noticed some of our timetables have less than favourable slots for lectures, how do these come about?
+* What are some of the absolute core features you could not go without on the current system?
+* What are some things about the current system you do not like?
+* How do you input data into the current system (i.e. student's ids and module choices etc).
+
+# Our system
+* 
