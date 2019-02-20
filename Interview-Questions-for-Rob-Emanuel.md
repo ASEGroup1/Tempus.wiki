@@ -15,3 +15,4 @@
 * We intend to generate our timetables largely automatically as we believe this will generate more favourable timetables, could you foresee any potential issues with this approach?
 * We intend to add an attendance system (explain), do you foresee any issues with this? Would it be possible in any way to link our system with the university that you know of? How would we go about this?
 * How would you like to input data? Do you have .csvs of student data available and if so would you be interested in using these?
+* We intend to add a system in which you can add certain constraints, making timetabling fairer. i.e. Disabled students get ground floor lecturers more often than average, or student who live far away get fewer 9 am starts. Do you think this would get used at Sussex? If so what are some potential characteristics you may prioritise for students and perhaps even staff?
